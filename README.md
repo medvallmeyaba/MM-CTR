@@ -1,4 +1,4 @@
-# MM-CTR-Multimodal-Click-Through-Rate-Prediction
+# MM-CTR-Multimodal-Click-
 Predict user will click on an item (video ,post,,,,etc) using both the user's behavior and the item's mutlmodal content
 
 -> Load four Parquet files.like train.parquet,valid.parquet,test_unlabeled.parquet,item_info.parquet
